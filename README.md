@@ -4,7 +4,7 @@
 
 This contains everything you need to run your app locally.
 
-View your app in vercel at 
+View your app in vercel at https://react-demo-ten-eosin.vercel.app/
 
 ## Run Locally
 
